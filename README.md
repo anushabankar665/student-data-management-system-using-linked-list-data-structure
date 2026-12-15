@@ -1,66 +1,70 @@
-Student Record Management System
+STUDENT RECORD MANAGEMENT SYSTEM
+Objective
 
-A menu-driven Student Record Management System developed using C programming.
-
-This project uses a Singly Linked List to manage student records and file handling to store records permanently.
+To develop a menu-driven Student Record Management System in C that manages student records using a singly linked list, dynamic memory allocation, searching, sorting, and file handling.
 
 Features
-Add new student records
-Delete records by roll number or name
-Display all student records
-Modify student details
-Search records by roll number, name, or percentage
-Sort records by name or percentage
-Save and load records using file handling
-Delete all records
-Reverse the linked list
-Save and exit or exit without saving
+Add Student Record
+Adds new student records.
+Automatically assigns the smallest available unique roll number.
+Delete Student Record
+Deletes records using roll number or name.
+Display Student Records
+Displays all student details in tabular format.
+Modify Student Record
+Modifies student details by searching using roll number, name, or percentage.
+Save and Load Records
+Saves student records in student.dat.
+Loads saved records automatically when the program starts.
+Sorting
+Sorts records alphabetically by name.
+Sorts records by percentage in descending order.
+Delete All Records
+Deletes all student records from the linked list.
+Reverse List
+Reverses the singly linked list.
 Technologies Used
 C Programming
+GCC Compiler
+Ubuntu
 Singly Linked List
 Dynamic Memory Allocation
-Pointers and Structures
-File Handling
 Makefile
-Project Structure
-text
-Student-Record-Management-System/
-│
-├── stud_main.c
-├── stud_add.c
-├── stud_del.c
-├── stud_show.c
-├── stud_mod.c
-├── stud_save.c
-├── student.h
-├── Makefile
-└── README.md
-
+Project Files
+stud_main.c
+stud_add.c
+stud_del.c
+stud_show.c
+stud_mod.c
+stud_save.c
+student.h
+Makefile
 Compilation
-
-Compile the project using the Makefile:
-
 bash
 make
 
 Execution
-
-Run the generated executable:
-
 bash
 ./student
 
-Clean
+Output
 
-To remove the generated executable and object files:
-
-bash
-make clean
-
-Data Storage
+The program displays a menu to perform different student record management operations.
 
 Student records are stored in a file named student.dat.
 
-Saved records are automatically loaded when the program starts.
+Clean
+bash
+make clean
+
+Concepts Used
+Structures and Pointers
+Singly Linked List
+Dynamic Memory Allocation
+File Handling
+Searching and Sorting
+Modular Programming
+Memory Management
+Input Validation
 
 
